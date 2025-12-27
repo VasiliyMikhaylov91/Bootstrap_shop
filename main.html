@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная</title>
+    <link href="./css/bootstrap.min.css" rel="stylesheet">
+  </head>
+  <body>
+  <div class="container-fluid" style="height: 100vh;">
+    <div class="row">
+        <div class="col-2 bg-dark min-height: 100vh" style="height: 100vh">
+            <div class="row mt-2">
+                <a class="navbar-brand col-1" href="#">
+                    <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg"
+                         alt="Logo" width="30" height="24">
+                </a>
+                <h4 class="col-10 ps-4 text-white"> Меню </h4>
+            </div>
+            <ul class="nav nav-pills flex-column mb-auto">
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link active text-white"> Главная </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white"> Категории </a>
+                </li>
+                <li class="nav-item mb-2">
+                    <a href="#" class="nav-link text-white"> Заказы </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link text-white"> Контакты </a>
+                </li>
+            </ul>
+            <div class="btn-group dropup position-absolute bottom-0 start-0">
+              <button type="button" class="btn btn-secondary dropdown-toggle"
+                      data-bs-toggle="dropdown" aria-expanded="false">
+                Пользователь
+              </button>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Профиль</a></li>
+                <li><a class="dropdown-item" href="#">Выход</a></li>
+              </ul>
+            </div>
+        </div>
+
+
+        <div class="col-10">
+            <h1 class="text-center mb-3">Главная</h1>
+            <p class="text-center text-muted mb-5">
+                Вы находитесь на сайте, предназначенном для продажи товаров.
+            </p>
+
+            <div class="d-flex gap-4 justify-content-center">
+                <div class="card product-card text-center shadow-sm">
+                    <div class="card-header bg-white">
+                        <strong>Товар 1</strong>
+                    </div>
+                    <div class="card-body">
+                        <h2>$100</h2>
+                        <p class="text-muted small">
+                            10 users included, 2 GB of storage,<br>
+                            Email support, Help center access
+                        </p>
+                        <button class="btn btn-outline-primary w-100">Купить</button>
+                    </div>
+                </div>
+
+                <div class="card product-card text-center shadow-sm">
+                    <div class="card-header bg-white">
+                        <strong>Товар 1</strong>
+                    </div>
+                    <div class="card-body">
+                        <h2>$100</h2>
+                        <p class="text-muted small">
+                            10 users included, 2 GB of storage,<br>
+                            Email support, Help center access
+                        </p>
+                        <button class="btn btn-outline-primary w-100">Купить</button>
+                    </div>
+                </div>
+
+                <div class="card product-card text-center shadow-sm">
+                    <div class="card-header bg-white">
+                        <strong>Товар 1</strong>
+                    </div>
+                    <div class="card-body">
+                        <h2>$100</h2>
+                        <p class="text-muted small">
+                            10 users included, 2 GB of storage,<br>
+                            Email support, Help center access
+                        </p>
+                        <button class="btn btn-outline-primary w-100">Купить</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
